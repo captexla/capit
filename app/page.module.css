@@ -72,9 +72,9 @@
 /* CAPIT Logo */
 .centerLogoContainer {
   display: flex;
-  justify-content: left;
+  justify-content: center;
   margin: 0; /* adjust this value to control spacing */
-  margin-top: 0px; /* reduces space above */
+  margin-top: 10px; /* reduces space above */
   margin-bottom: 0px; /* space below logo */
 }
 

@@ -48,10 +48,10 @@ export default function HomePage() {
 <div className="shell">
   <div className={styles.centerLogoContainer}>
     <Image
-      src="/capit_logo_transparent.png"
+    src="/capit_logo_transparent_1024x360.png"
       alt="CAPIT Logo"
-      width={240}
-      height={240}
+      width={384}
+      height={135}
     />
   </div>
 </div>
@@ -149,19 +149,19 @@ export default function HomePage() {
                 <li>
                   <div className="about-bullet"></div>
                   <div>
-                    <strong>Real-world anchor:</strong> CAPIT supply expansion is tied to documented plugged wells, not hype or arbitrary emissions numbers.
+                    <strong>Real-world anchor -</strong> CAPIT supply expansion is tied to documented plugged wells, not hype or arbitrary emissions numbers.
                   </div>
                 </li>
                 <li>
                   <div className="about-bullet"></div>
                   <div>
-                    <strong>No credit claims:</strong> CAPIT is explicitly not a carbon credit. It symbolizes activity, not compliance.
+                    <strong>No credit claims -</strong> CAPIT is explicitly not a carbon credit. It symbolizes activity, not compliance.
                   </div>
                 </li>
                 <li>
                   <div className="about-bullet"></div>
                   <div>
-                    <strong>Methodology-agnostic:</strong> If a well is properly plugged, it’s good for the environment. CAPIT keeps the story simple.
+                    <strong>Methodology-agnostic -</strong> If a well is properly plugged, it’s good for the environment. CAPIT keeps the story simple.
                   </div>
                 </li>
               </ul>
@@ -169,28 +169,28 @@ export default function HomePage() {
 
             <div className="about-card">
               <div style={{ fontWeight: 600, color: "#e5e7eb", marginBottom: "0.25rem" }}>
-                How the CAPIT flow works
+                How the CAPIT flow works:
               </div>
               <p>
                 CAPIT turns well plugging into an on-chain feedback loop that strengthens the ecosystem without flooding circulating supply.
               </p>
               <div className="about-flow">
                 <div className="flow-step">
-                  <span className="flow-step-tag">Step 1</span>
-                  <span>U.S. onshore wells are plugged and recorded.</span>
+                  <span className="flow-step-tag"><strong>Step 1</strong></span>
+                  <span>: U.S. onshore wells are plugged and recorded.</span>
                 </div>
                 <div className="flow-step">
-                  <span className="flow-step-tag">Step 2</span>
-                  <span>Monthly data update calculates new plugged wells.</span>
+                  <span className="flow-step-tag"><strong>Step 2</strong></span>
+                  <span>: Monthly data update calculates new plugged wells.</span>
                 </div>
                 <div className="flow-step">
-                  <span className="flow-step-tag">Step 3</span>
-                  <span>Protocol mints 750 CAPIT per new well to the Treasury.</span>
+                  <span className="flow-step-tag"><strong>Step 3</strong></span>
+                  <span>: Protocol mints 750 CAPIT per new well to the Treasury.</span>
                 </div>
                 <div className="flow-step">
-                  <span className="flow-step-tag">Step 4</span>
+                  <span className="flow-step-tag"><strong>Step 4</strong></span>
                   <span>
-                    Treasury growth supports the future VCAP methane-backed token and the credibility of the whole ecosystem.
+                    : Treasury growth supports the future VCAP methane-backed token and the credibility of the whole ecosystem.
                   </span>
                 </div>
               </div>

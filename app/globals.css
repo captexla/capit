@@ -50,7 +50,7 @@ body, html {
   display: flex;
   flex-direction: column;
   gap: 2rem;
-  padding: 4rem 0;
+  padding: 0rem 0;
 }
 .hero-grid {
   display: grid;
