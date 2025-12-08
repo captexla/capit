@@ -149,19 +149,19 @@ export default function HomePage() {
                 <li>
                   <div className="about-bullet"></div>
                   <div>
-                    <strong>Real-world anchor -</strong> CAPIT supply expansion is tied to documented plugged wells, not hype or arbitrary emissions numbers.
+                    <strong>Real-world anchor:</strong> CAPIT supply expansion is tied to documented plugged wells, not hype or arbitrary emissions numbers.
                   </div>
                 </li>
                 <li>
                   <div className="about-bullet"></div>
                   <div>
-                    <strong>No credit claims -</strong> CAPIT is explicitly not a carbon credit. It symbolizes activity, not compliance.
+                    <strong>No credit claims:</strong> CAPIT is explicitly not a carbon credit. It symbolizes activity, not compliance.
                   </div>
                 </li>
                 <li>
                   <div className="about-bullet"></div>
                   <div>
-                    <strong>Methodology-agnostic -</strong> If a well is properly plugged, it’s good for the environment. CAPIT keeps the story simple.
+                    <strong>Methodology-agnostic:</strong> If a well is properly plugged, it’s good for the environment. CAPIT keeps the story simple.
                   </div>
                 </li>
               </ul>
