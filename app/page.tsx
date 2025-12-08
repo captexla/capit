@@ -45,16 +45,16 @@ export default function HomePage() {
         </div>
       </header>
       {/* Logo between NAVBAR and HERO */}
-<div className="shell">
-  <div className={styles.centerLogoContainer}>
-    <Image
-    src="/capit_logo_transparent_1024x360.png"
-      alt="CAPIT Logo"
-      width={384}
-      height={135}
-    />
-  </div>
-</div>
+      <div className="shell">
+        <div className={styles.centerLogoContainer}>
+          <Image
+            src="/capit_logo_transparent_1024x360.png"
+            alt="CAPIT Logo"
+            width={384}
+            height={135}
+          />
+        </div>
+      </div>
 
       {/* HERO */}
       <section id="home" className="hero">
@@ -145,54 +145,55 @@ export default function HomePage() {
                 Every time a U.S. onshore well is plugged, CAPIT’s ecosystem reacts. Once a month, national plugging data is updated, and the protocol mints{" "}
                 <strong>750 CAPIT per newly plugged well</strong> directly into the Treasury Vault.
               </p>
-              <ul className="about-list">
-                <li>
-                  <div className="about-bullet"></div>
-                  <div>
+
+              <ul className={styles.aboutList}>
+                <li className={styles.aboutListItem}>
+                  <span className={styles.aboutBullet}></span>
+                  <span>
                     <strong>Real-world anchor:</strong> CAPIT supply expansion is tied to documented plugged wells, not hype or arbitrary emissions numbers.
-                  </div>
+                  </span>
                 </li>
-                <li>
-                  <div className="about-bullet"></div>
-                  <div>
+                <li className={styles.aboutListItem}>
+                  <span className={styles.aboutBullet}></span>
+                  <span>
                     <strong>No credit claims:</strong> CAPIT is explicitly not a carbon credit. It symbolizes activity, not compliance.
-                  </div>
+                  </span>
                 </li>
-                <li>
-                  <div className="about-bullet"></div>
-                  <div>
+                <li className={styles.aboutListItem}>
+                  <span className={styles.aboutBullet}></span>
+                  <span>
                     <strong>Methodology-agnostic:</strong> If a well is properly plugged, it’s good for the environment. CAPIT keeps the story simple.
-                  </div>
+                  </span>
                 </li>
               </ul>
             </div>
+          </div>
 
-            <div className="about-card">
-              <div style={{ fontWeight: 600, color: "#e5e7eb", marginBottom: "0.25rem" }}>
-                How the CAPIT flow works:
+          <div className="about-card">
+            <div style={{ fontWeight: 600, color: "#e5e7eb", marginBottom: "0.25rem" }}>
+              How the CAPIT flow works:
+            </div>
+            <p>
+              CAPIT turns well plugging into an on-chain feedback loop that strengthens the ecosystem without flooding circulating supply.
+            </p>
+            <div className="about-flow">
+              <div className="flow-step">
+                <span className="flow-step-tag"><strong>Step 1</strong></span>
+                <span>: U.S. onshore wells are plugged and recorded.</span>
               </div>
-              <p>
-                CAPIT turns well plugging into an on-chain feedback loop that strengthens the ecosystem without flooding circulating supply.
-              </p>
-              <div className="about-flow">
-                <div className="flow-step">
-                  <span className="flow-step-tag"><strong>Step 1</strong></span>
-                  <span>: U.S. onshore wells are plugged and recorded.</span>
-                </div>
-                <div className="flow-step">
-                  <span className="flow-step-tag"><strong>Step 2</strong></span>
-                  <span>: Monthly data update calculates new plugged wells.</span>
-                </div>
-                <div className="flow-step">
-                  <span className="flow-step-tag"><strong>Step 3</strong></span>
-                  <span>: Protocol mints 750 CAPIT per new well to the Treasury.</span>
-                </div>
-                <div className="flow-step">
-                  <span className="flow-step-tag"><strong>Step 4</strong></span>
-                  <span>
-                    : Treasury growth supports the future VCAP methane-backed token and the credibility of the whole ecosystem.
-                  </span>
-                </div>
+              <div className="flow-step">
+                <span className="flow-step-tag"><strong>Step 2</strong></span>
+                <span>: Monthly data update calculates new plugged wells.</span>
+              </div>
+              <div className="flow-step">
+                <span className="flow-step-tag"><strong>Step 3</strong></span>
+                <span>: Protocol mints 750 CAPIT per new well to the Treasury.</span>
+              </div>
+              <div className="flow-step">
+                <span className="flow-step-tag"><strong>Step 4</strong></span>
+                <span>
+                  : Treasury growth supports the future VCAP methane-backed token and the credibility of the whole ecosystem.
+                </span>
               </div>
             </div>
           </div>
